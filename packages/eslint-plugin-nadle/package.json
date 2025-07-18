@@ -1,14 +1,18 @@
 {
-	"name": "my-package",
+	"name": "eslint-plugin-nadle",
 	"private": true,
 	"scripts": {
 		"build": "tsc --project tsconfig.build.json",
 		"start": "tsc --project tsconfig.build.json --watch",
 		"test": "echo \"No tests yet. This is a template project.\""
 	},
-	"dependencies": {},
 	"devDependencies": {
+		"@types/node": "^22.16.4",
+		"@typescript-eslint/utils": "^8.37.0",
 		"typescript": "^5.8.2"
+	},
+	"peerDependencies": {
+		"eslint": "^9.0.0"
 	},
 	"engines": {
 		"node": ">=20"
