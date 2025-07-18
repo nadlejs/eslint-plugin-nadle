@@ -1,0 +1,34 @@
+{
+	"name": "root",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"prepare": "husky",
+		"start": "pnpm -r --parallel start"
+	},
+	"devDependencies": {
+		"@nadle/eslint-config": "^1.0.2",
+		"@nadle/prettier-config": "^0.0.5",
+		"@nadle/ts-config": "^0.0.2",
+		"cspell": "^9.1.5",
+		"eslint": "^9.31.0",
+		"husky": "^9.1.7",
+		"jiti": "^2.4.2",
+		"lint-staged": "^16.1.2",
+		"nadle": "^0.4.0",
+		"prettier": "^3.6.2",
+		"rimraf": "^6.0.1",
+		"typescript": "^5.8.2",
+		"typescript-eslint": "^8.36.0"
+	},
+	"engines": {
+		"node": ">=20"
+	},
+	"packageManager": "pnpm@10.13.1+sha512.37ebf1a5c7a30d5fabe0c5df44ee8da4c965ca0c5af3dbab28c3a1681b70a256218d05c81c9c0dcf767ef6b8551eb5b960042b9ed4300c59242336377e01cfad",
+	"prettier": "@nadle/prettier-config",
+	"lint-staged": {
+		"*": "cspell --no-must-find-files --gitignore",
+		"*.ts": "eslint --fix",
+		"*.{ts,yml,json}": "prettier --write"
+	}
+}
